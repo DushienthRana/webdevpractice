@@ -1,0 +1,23 @@
+<form action="/checkout" method="POST">
+  <p>
+    <label for="username">Username (4–12 characters):</label>
+    <input type="text" id="username" name="username" minlength="4" maxlength="12" required>
+  </p>
+  <p>
+    <label for="pincode">PIN Code (6 digits):</label>
+    <input type="text" id="pincode" name="pincode" pattern="[0-9]{6}" title="Please enter a valid 6-digit PIN code" required>
+  </p>
+  <p>
+    <label for="phone">Mobile Number (10 digits):</label>
+    <input type="tel" id="phone" name="phone" pattern="[6-9][0-9]{9}" title="Enter a 10-digit Indian mobile number starting with 6-9" required>
+  </p>
+  <p>
+    <label for="qty">Quantity (1–10):</label>
+    <input type="number" id="qty" name="qty" min="1" max="10" value="1" required>
+  </p>
+  <p>
+    <label for="contact-email">Email:</label>
+    <input type="email" id="contact-email" name="email" required>
+  </p>
+  <button type="submit">Submit Order</button>
+</form>
